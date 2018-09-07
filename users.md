@@ -37,7 +37,7 @@ POST
 > Type: JSON
 >
 > Success Status Code: 200
-
+---
 ### 회원가입 요청
 
 **Sub URI**
@@ -77,7 +77,7 @@ POST
 > Type: JSON
 >
 > Success Status Code: 201
-
+---
 ### 닉네임 가져오기
 
 **Sub URI**
@@ -117,7 +117,7 @@ GET
     "nickname": "presto"
 }
 ```
-
+---
 ### 닉네임 설정하기
 
 **Sub URI**
