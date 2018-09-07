@@ -26,14 +26,14 @@ GET
 
 - JSON 객체
 
-  - Language 타입
+  - `Language` 타입
 
   | Key     | Value Type | 비고                                |
   | ------- | ---------- | ----------------------------------- |
   | english | String     | 영문                                |
   | korean  | String?    | english를 한국어로 지역화, Optional |
 
-  - Stage 타입
+  - `Stage` 타입
 
   | Key        | Value Type | 비고                                                         |
   | ---------- | ---------- | ------------------------------------------------------------ |
@@ -41,7 +41,7 @@ GET
   | difficulty | String     | 난이도<br />ex) normal / hard / maximum / special / xb / redesign |
   | title      | *Language* | 곡명                                                         |
 
-  - Mission 타입
+  - `Mission` 타입
 
   | Key      | Value Type | 비고                                       |
   | -------- | ---------- | ------------------------------------------ |
@@ -188,14 +188,14 @@ GET
 
 - JSON 객체
 
-  - Language 타입
+  - `Language` 타입
 
   | Key     | Value Type | 비고                                |
   | ------- | ---------- | ----------------------------------- |
   | english | String     | 영문                                |
   | korean  | String?    | english를 한국어로 지역화, Optional |
 
-  - Stage 타입
+  - `Stage` 타입
 
   | Key        | Value Type | 비고                                                         |
   | ---------- | ---------- | ------------------------------------------------------------ |
@@ -203,7 +203,7 @@ GET
   | difficulty | String     | 난이도<br />ex) normal / hard / maximum / special / xb / redesign |
   | title      | *Language* | 곡명                                                         |
 
-  - Mission 타입
+  - `Mission` 타입
 
   | Key      | Value Type | 비고                                       |
   | -------- | ---------- | ------------------------------------------ |
