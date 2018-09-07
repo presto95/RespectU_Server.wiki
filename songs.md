@@ -26,14 +26,14 @@ GET
 
 - JSON 객체
 
-  - Language 타입
+  - `Language` 타입
 
   | Key     | Value Type | 비고                                |
   | ------- | ---------- | ----------------------------------- |
   | english | String     | 영문                                |
   | korean  | String?    | english를 한국어로 지역화, Optional |
 
-  - Button 타입
+  - `Button` 타입
 
   | Key     | Value Type | 비고                      |
   | ------- | ---------- | ------------------------- |
@@ -41,7 +41,7 @@ GET
   | hard    | Int        | 하드 난이도, Default: 0   |
   | maximum | Int        | 맥시멈 난이도, Default: 0 |
 
-  - Song 타입
+  - `Song` 타입
 
   | Key       | Value Type | 비고                                                         |
   | --------- | ---------- | ------------------------------------------------------------ |
@@ -162,14 +162,14 @@ GET
 
 - JSON 객체
 
-  - Language 타입
+  - `Language` 타입
 
   | Key     | Value Type | 비고                                |
   | ------- | ---------- | ----------------------------------- |
   | english | String     | 영문                                |
   | korean  | String?    | english를 한국어로 지역화, Optional |
 
-  - Button 타입
+  - `Button` 타입
 
   | Key     | Value Type | 비고                      |
   | ------- | ---------- | ------------------------- |
@@ -177,7 +177,7 @@ GET
   | hard    | Int        | 하드 난이도, Default: 0   |
   | maximum | Int        | 맥시멈 난이도, Default: 0 |
 
-  - Song 타입
+  - `Song` 타입
 
   | Key       | Value Type | 비고                                                         |
   | --------- | ---------- | ------------------------------------------------------------ |
