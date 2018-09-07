@@ -26,14 +26,14 @@ GET
 
 - JSON 객체
 
-  - Language 타입
+  - `Language` 타입
 
   | Key     | Value Type | 비고                                |
   | ------- | ---------- | ----------------------------------- |
   | english | String     | 영문                                |
   | korean  | String?    | english를 한국어로 지역화, Optional |
 
-  - Achievement 타입
+  - `Achievement` 타입
 
   | Key     | Value Type | 비고                                                         |
   | ------- | ---------- | ------------------------------------------------------------ |
@@ -114,14 +114,14 @@ GET
 
 - JSON 객체
 
-  - Language 타입
+  - `Language` 타입
 
   | Key     | Value Type | 비고                                |
   | ------- | ---------- | ----------------------------------- |
   | english | String     | 영문                                |
   | korean  | String?    | english를 한국어로 지역화, Optional |
 
-  - Achievement 타입
+  - `Achievement` 타입
 
   | Key     | Value Type | 비고                                                         |
   | ------- | ---------- | ------------------------------------------------------------ |
