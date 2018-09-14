@@ -518,6 +518,4 @@ POST
 
 **Response**
 
-> Type: JSON
->
 > Success Status Code: 201
